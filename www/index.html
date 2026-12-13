@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اتحاد الصرافين في إدلب</title>
+<style>
+:root{box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#1f262e;--line:#4b5563;--gold:#f2c96b;--warn:#ff8a5c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--gold);font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;font-weight:700}
+.wrap{max-width:520px;margin:0 auto;padding:12px}
+.fr{border:3px solid var(--line);border-radius:22px;padding:12px;margin-bottom:12px}
+.bx{border:3px solid var(--line);border-radius:14px;min-height:54px;display:flex;align-items:center;justify-content:center;font-size:26px;background:transparent;color:var(--gold);padding:4px 10px;direction:ltr}
+button{font:inherit;cursor:pointer}
+.hd{display:flex;align-items:center;gap:12px;padding:0}
+.hd .lg{padding:10px 12px;border-inline-end:3px solid var(--line);display:flex}
+.hd .tt{flex:1;text-align:center;padding:8px}
+.tt div:first-child{font-size:22px}.tt div+div{font-size:17px;direction:ltr}
+.r1{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;margin-bottom:8px}
+.r1 .bx{min-height:60px}
+.dt{font-size:24px}.dt.st{color:var(--warn)}
+.rates{position:relative;margin:38px 0 42px;border:3px solid var(--line);border-radius:18px;padding:22px 10px;display:flex;justify-content:space-between;gap:10px}
+.rates .bx{width:41%;flex-direction:column;font-size:24px;min-height:62px}
+.rates small{font-size:11px;color:var(--line);font-weight:600}
+.bd{position:absolute;left:50%;transform:translateX(-50%);width:64px;height:64px;border-radius:50%;border:3px solid var(--line);background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:24px;z-index:1}
+.bd.t{top:-34px}.bd.b{bottom:-34px}
+.cv{display:grid;grid-template-columns:54px 1fr 54px;gap:6px;margin-bottom:6px}
+.cv input{width:100%;border:3px solid var(--line);border-radius:6px;background:transparent;color:var(--gold);font:inherit;font-size:26px;text-align:center;direction:ltr;min-height:54px}
+.cv .bx{font-size:22px;padding:2px}
+.mg{display:grid;grid-template-columns:70px 1fr 70px;gap:6px;margin:0 36px 6px}
+.pr{display:flex;align-items:center;justify-content:space-between;border-top:3px solid var(--line);border-bottom:3px solid var(--line);padding:6px 2px;margin-top:12px;direction:ltr;font-size:24px}
+.pr button{background:none;border:0;color:var(--gold);font:inherit;display:flex;gap:8px;align-items:center}
+.ic{width:26px;height:26px;fill:var(--gold)}
+.hl{min-height:120px;padding:6px 2px;font-size:15px;color:var(--gold)}
+.hl div{display:grid;grid-template-columns:1.2fr 1fr 1fr;text-align:center;padding:4px 0;border-bottom:1px solid var(--line);direction:ltr}
+.md{display:flex;gap:6px;margin-bottom:10px;direction:ltr}
+.md button{flex:1;border:3px solid var(--line);border-radius:12px;background:transparent;color:var(--gold);padding:6px;font-size:16px}
+.md button.on{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+.ft{text-align:center;font-size:22px;padding:22px 8px;position:relative}
+.gear{position:absolute;inset-inline-start:8px;top:6px;background:none;border:0;color:var(--line);font-size:18px}
+.old{text-align:center;font-size:13px;color:var(--line);margin:-24px 0 26px;direction:ltr}
+.msg{text-align:center;font-size:14px;color:var(--warn);margin-bottom:8px}
+.ad{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--gold);font-size:15px}
+.hide{display:none}
+label{display:block;font-size:13px;margin:8px 0 2px}
+.adm input[type=text],.adm input[type=number],.adm input[type=date]{width:100%;padding:8px;border:2px solid var(--line);border-radius:8px;background:transparent;color:var(--gold);font:inherit;direction:ltr}
+.adm input[type=color]{width:60px;height:36px;border:2px solid var(--line);background:transparent}
+.adm input[type=checkbox]{width:18px;height:18px;vertical-align:middle;margin-inline-end:6px}
+.adm .rw{display:grid;grid-template-columns:70px 1fr 1fr;gap:6px;align-items:center;margin-top:6px}
+.sv{margin-top:12px;width:100%;padding:10px;border-radius:12px;border:0;background:var(--gold);color:var(--bg);font-size:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="fr hd"><div class="lg"><svg id="logo" width="84" height="84" viewBox="-50 -50 100 100"></svg></div>
+<div class="tt"><div id="tAr">اتحاد الصرافين في إدلب</div><div id="tEn">Union of Money Exchangers in Idlib</div></div></div>
+<div id="msg" class="msg hide"></div>
+
+<div id="v1">
+<div class="fr">
+<div class="r1"><button class="bx" id="cal"><svg class="ic" viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zM5 9h14v11H5zm2 2v3h3v-3zm5 0v3h3v-3zm-5 4v3h3v-3zm5 0v3h3v-3z"/></svg></button>
+<div class="bx dt" id="dt">0000-00-00 00:00</div>
+<button class="bx" id="rf"><svg class="ic" viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 8 8h-2a6 6 0 1 1-1.8-4.2L14 10h7V3l-2.6 2.6A7.9 7.9 0 0 0 12 4zm-1 4v5l4 2 .8-1.5-3-1.5V8z"/></svg></button></div>
+<input type="date" id="dp" class="hide">
+<div class="md"><button data-m="ut" class="on">$ ⇄ ₺</button><button data-m="us">$ ⇄ ل.س</button><button data-m="ts">₺ ⇄ ل.س</button></div>
+<div class="rates"><div class="bd t" id="bt"></div>
+<div class="bx"><small>بيع</small><span id="rs">0</span></div><div class="bx"><small>شراء</small><span id="rb">0</span></div>
+<div class="bd b" id="bb"></div></div>
+<div class="old hide" id="old"></div>
+<div class="cv"><div class="bx" id="s1"></div><input id="amt" type="number" inputmode="decimal" value="1" min="0" step="any"><div class="bx" id="s1b"></div></div>
+<div class="mg"><button class="bx" id="mn">−</button><div class="bx" id="mv" style="font-size:22px">0</div><button class="bx" id="pl">+</button></div>
+<div class="cv"><div class="bx" id="s2"></div><div class="bx" id="res">0</div><div class="bx" id="s2b"></div></div>
+<div class="pr"><button id="sw" aria-label="تبديل"><span id="pl1">USD</span><svg class="ic" viewBox="0 0 24 24"><path d="M7 7h11l-3-3 1.4-1.4L22 8l-5.6 5.4L15 12l3-3H7zm10 10H6l3 3-1.4 1.4L2 16l5.6-5.4L9 12l-3 3h11z"/></svg><span id="pl2">TRY</span></button>
+<button id="cal2"><svg class="ic" viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zM5 9h14v11H5z"/></svg></button></div>
+<div class="hl" id="hl"></div>
+</div>
+<div id="ad"></div>
+</div>
+
+<div id="v2" class="hide adm">
+<div class="fr"><label>الرمز السري للمشرف</label><input type="text" id="tk" autocomplete="off"></div>
+<div class="fr"><label>تاريخ النشرة</label><input type="date" id="rdate">
+<div id="rform"></div><button class="sv" id="saveR">حفظ الأسعار</button></div>
+<div class="fr"><label>الاسم بالعربية</label><input type="text" data-k="tAr"><label>الاسم بالإنجليزية</label><input type="text" data-k="tEn"><label>نص أسفل الصفحة</label><input type="text" data-k="foot">
+<label>لون الذهب</label><input type="color" data-k="gold"><label>لون الخلفية</label><input type="color" data-k="bg">
+<label><input type="checkbox" data-k="showOld">عرض الليرة القديمة (×100)</label>
+<label><input type="checkbox" data-k="annOn">إعلان نصي أعلى الصفحة</label><input type="text" data-k="ann">
+<label><input type="checkbox" data-k="adOn">مساحة إعلان</label><input type="text" data-k="adIcon" placeholder="رمز"><input type="text" data-k="adText" placeholder="النص" style="margin-top:6px"><input type="text" data-k="adLink" placeholder="https://" style="margin-top:6px">
+<button class="sv" id="saveC">حفظ الإعدادات</button></div>
+</div>
+<div class="fr ft"><button class="gear hide" id="gear">⚙</button><span id="ftx">اتحاد الصرافين في إدلب</span></div>
+</div>
+
+<script>
+const API="https://CHANGE-ME.workers.dev";
+let token=localStorage.getItem("tk")||"";
+const PAIRS={ut:["USD","TRY","$","₺"],us:["USD","SYP","$","ل.س"],ts:["TRY","SYP","₺","ل.س"]};
+const DEF={tAr:"اتحاد الصرافين في إدلب",tEn:"Union of Money Exchangers in Idlib",foot:"اتحاد الصرافين في إدلب",gold:"#f2c96b",bg:"#1f262e",showOld:true,annOn:false,ann:"",adOn:false,adIcon:"📢",adText:"",adLink:""};
+let cfg={...DEF},rates={date:"",ts:0,p:{}},over=null,hist=[],mode="ut",swap=false,mg=0,db=null,admin=false,filled={c:0,r:0};
+const $=s=>document.querySelector(s);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const num=v=>{const n=parseFloat(v);return isNaN(n)?null:n};
+const f=n=>n==null||!isFinite(n)?"0":Number(n).toLocaleString("en-US",{maximumFractionDigits:n>=10?2:4});
+const hex=v=>/^#[0-9a-f]{6}$/i.test(v);
+
+(()=>{const g=$("#logo"),N="http://www.w3.org/2000/svg";
+for(let i=0;i<10;i++){const a=i*Math.PI/5,c=document.createElementNS(N,"circle");c.setAttribute("cx",(36*Math.cos(a)).toFixed(1));c.setAttribute("cy",(36*Math.sin(a)).toFixed(1));c.setAttribute("r","13");c.setAttribute("fill","none");c.setAttribute("stroke","currentColor");c.setAttribute("stroke-width","4");g.append(c)}
+const d=document.createElementNS(N,"path");d.setAttribute("d","M0-20 20 0 0 20-20 0z");d.setAttribute("fill","currentColor");g.append(d);g.style.color="var(--gold)"})();
+
+function view(r){ // [buy,sell] in current orientation
+  if(!r||r.b==null||r.s==null)return[null,null];
+  return swap?[1/r.s,1/r.b]:[r.b,r.s];
+}
+function applyCfg(){
+  $("#tAr").textContent=cfg.tAr;$("#tEn").textContent=cfg.tEn;$("#ftx").textContent=cfg.foot;document.title=cfg.tAr;
+  const r=document.documentElement.style;
+  if(hex(cfg.gold))r.setProperty("--gold",cfg.gold);if(hex(cfg.bg))r.setProperty("--bg",cfg.bg);
+  const m=$("#msg");
+  const ad=$("#ad");ad.textContent="";
+  if(cfg.adOn&&cfg.adText){const l=String(cfg.adLink).startsWith("https://");const c=el(l?"a":"div","fr ad");if(l){c.href=cfg.adLink;c.target="_blank";c.rel="noopener sponsored"}c.append(el("span","",cfg.adIcon||"📢"),el("span","",cfg.adText));ad.append(c)}
+  if(cfg.annOn&&cfg.ann){m.textContent=cfg.ann;m.classList.remove("hide")}else if(!m.dataset.err)m.classList.add("hide");
+}
+function render(){
+  const P=PAIRS[mode],base=swap?1:0,q=swap?0:1;
+  const r=(over||rates).p[mode],[b,s]=view(r);
+  $("#bt").textContent=P[2+base];$("#bb").textContent=P[2+q];
+  $("#s1").textContent=$("#s1b").textContent=P[2+base];$("#s2").textContent=$("#s2b").textContent=P[2+q];
+  $("#pl1").textContent=P[base];$("#pl2").textContent=P[q];
+  $("#rb").textContent=f(b);$("#rs").textContent=f(s);
+  const o=$("#old");
+  if(cfg.showOld&&!swap&&r&&P[1]==="SYP"){o.textContent="بالقديمة: "+f(r.b*100)+" / "+f(r.s*100);o.classList.remove("hide")}else o.classList.add("hide");
+  const src=over||rates,d=$("#dt");
+  d.textContent=src.date?src.date+(src.ts&&!over?" "+new Date(src.ts).toTimeString().slice(0,5):""):"0000-00-00 00:00";
+  d.classList.toggle("st",!over&&src.ts>0&&Date.now()-src.ts>864e5);
+  document.querySelectorAll(".md button").forEach(x=>x.classList.toggle("on",x.dataset.m===mode));
+  $("#mv").textContent=f(mg);
+  const h=$("#hl");h.textContent="";
+  hist.slice(0,15).forEach(x=>{const [hb,hs]=view(x.p&&x.p[mode]);const row=el("div");row.append(el("span","",x.date),el("span","",f(hb)),el("span","",f(hs)));h.append(row)});
+  calc();
+}
+function calc(){
+  const r=(over||rates).p[mode],a=num($("#amt").value);
+  if(!r||r.b==null||r.s==null||a==null){$("#res").textContent="0";return}
+  const [b,s]=view(r);
+  $("#res").textContent=f(swap?a*(b+mg):a*(b+mg));
+}
+function step(){const r=(over||rates).p[mode];const [b]=view(r);return b>=50?1:b>=5?0.5:0.05}
+$("#pl").onclick=()=>{mg=+(mg+step()).toFixed(4);$("#mv").textContent=f(mg);calc()};
+$("#mn").onclick=()=>{mg=+(mg-step()).toFixed(4);$("#mv").textContent=f(mg);calc()};
+$("#amt").oninput=calc;
+$("#sw").onclick=()=>{swap=!swap;mg=0;render()};
+document.querySelectorAll(".md button").forEach(b=>b.onclick=()=>{mode=b.dataset.m;swap=false;mg=0;render()});
+
+function pick(){const d=$("#dp");try{d.showPicker()}catch(e){d.classList.remove("hide");d.focus()}}
+$("#cal").onclick=$("#cal2").onclick=pick;
+$("#dp").onchange=e=>{const d=e.target.value;if(!d)return;over=hist.find(x=>x.date===d)||{date:d,ts:0,p:{}};render()};
+$("#rf").onclick=()=>{over=null;mg=0;load()};
+
+function fillCfg(){document.querySelectorAll("[data-k]").forEach(i=>{const v=cfg[i.dataset.k];if(i.type==="checkbox")i.checked=!!v;else i.value=v==null?"":v})}
+function buildR(){
+  const b=$("#rform");b.textContent="";
+  [["ut","$ ⇄ ₺"],["us","$ ⇄ ل.س"],["ts","₺ ⇄ ل.س"]].forEach(([k,l])=>{
+    const w=el("div","rw");w.append(el("span","",l));
+    ["b","s"].forEach(x=>{const i=el("input");i.type="number";i.step="any";i.placeholder=x==="b"?"شراء":"بيع";i.dataset.p=k;i.dataset.f=x;i.value=(rates.p[k]||{})[x]??"";w.append(i)});b.append(w)});
+  $("#rdate").value=rates.date||new Date().toISOString().slice(0,10);
+}
+async function api(path,body){
+  const r=await fetch(API+path,{method:body?"POST":"GET",headers:body?{"Content-Type":"application/json",Authorization:"Bearer "+token}:{},body:body?JSON.stringify(body):undefined});
+  if(!r.ok)throw new Error(r.status);return r.json()}
+async function save(btn,fn){const o=btn.textContent;btn.disabled=true;try{await fn();btn.textContent="تم الحفظ ✓"}catch(e){btn.textContent=String(e.message)==="401"?"الرمز السري غير صحيح":"تعذر الحفظ"}setTimeout(()=>{btn.textContent=o;btn.disabled=false},2200)}
+function keep(){token=$("#tk").value.trim();localStorage.setItem("tk",token)}
+$("#saveC").onclick=e=>save(e.target,async()=>{keep();const n={...cfg};document.querySelectorAll("[data-k]").forEach(i=>{n[i.dataset.k]=i.type==="checkbox"?i.checked:i.value.trim()});await api("/api/config",n);cfg=n;applyCfg()});
+$("#saveR").onclick=e=>save(e.target,async()=>{keep();const p={};["ut","us","ts"].forEach(k=>{p[k]={};document.querySelectorAll('[data-p="'+k+'"]').forEach(i=>{p[k][i.dataset.f]=num(i.value)})});await api("/api/rates",{date:$("#rdate").value,p});await load()});
+$("#gear").onclick=()=>{const a=$("#v2").classList.toggle("hide");$("#v1").classList.toggle("hide",!a)};
+
+async function load(){
+  const m=$("#msg");let st;
+  try{st=await api("/api/state");delete m.dataset.err;localStorage.setItem("st",JSON.stringify(st))}
+  catch(e){try{st=JSON.parse(localStorage.getItem("st"))}catch(x){}m.dataset.err=1;m.textContent="لا يوجد اتصال، تظهر آخر أسعار محفوظة";m.classList.remove("hide")}
+  if(st){cfg={...DEF,...st.cfg};if(!over)rates={date:"",ts:0,p:{},...st.rates};hist=st.hist||[]}
+  applyCfg();render();
+  if(!filled.r){buildR();fillCfg();$("#tk").value=token;filled.r=1}
+}
+let taps=0;$("#ftx").onclick=()=>{if(++taps>=5){taps=0;$("#gear").classList.remove("hide")}};
+if(token)$("#gear").classList.remove("hide");
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)load()});
+setInterval(load,120000);
+applyCfg();render();load();
+</script>
+</body>
+</html>
